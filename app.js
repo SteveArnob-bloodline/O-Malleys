@@ -27,7 +27,8 @@ const menuData = [
       { name: "Rainbow Rush", price: 210, icon: "🌈" },
       { name: "Virgin Mojito", price: 215, icon: "🌿" },
       { name: "Mojito", price: 220, icon: "🍸" },
-      { name: "Shirley Temple", price: 240, icon: "🍒" }
+      { name: "Shirley Temple", price: 240, icon: "🍒" },
+      { name: "Sweet Tea", price: 40, icon: "🍵" }
     ]
   },
   {
@@ -55,7 +56,8 @@ const menuData = [
       { name: "Halka Pinik", price: 350, icon: "🥡" },
       { name: "Broken Meal", price: 550, icon: "🍱" },
       { name: "Special Dizz", price: 750, icon: "🍽️" },
-      { name: "Party Monster", price: 999, icon: "🎉" }
+      { name: "Party Monster", price: 999, icon: "🎉" },
+      { name: "No Pinik", price: 899, icon: "😊" }
     ]
   }
 ];
@@ -77,6 +79,7 @@ const meals = [
   { name: "🍷 Halka Pinik ($350)", ingredients: ["2x Margarita", "2x Nachos", "2x Hot Dog"] },
   { name: "💔 Broken Meal ($550)", ingredients: ["2x Jameson", "2x Vodka", "2x Ham Sandwich", "2x Chips"] },
   { name: "🌀 Special Dizz ($750)", ingredients: ["2x Whiskey Sour", "2x Rainbow Rush", "2x Mojito", "2x Ham Sandwich", "2x Hot Dog"] },
+  { name: "😊 NO PINIK ($899)", ingredients: ["2x Shirley Temple", "5x S'mores", "5x Hot Dog", "5x Sweet Tea"] },
   { name: "🌟 Party Monster ($999)", ingredients: ["4x Shirley Temple", "4x Bloody Mary", "4x Absinthe", "4x Lime", "2x Ham Sandwich", "2x Hot Dog", "2x Nachos"] }
 ];
 
